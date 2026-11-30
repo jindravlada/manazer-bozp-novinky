@@ -1,0 +1,29 @@
+{
+  "format": "manazer-bozp-novinky-prehled",
+  "format_version": 1,
+  "id": "2026-W48",
+  "issued_at": "2026-11-30",
+  "period": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "status": "novinky",
+  "ai_notice": "Tento přehled byl vytvořen pomocí umělé inteligence. Může obsahovat nepřesnosti nebo opomenutí. Před použitím informací v praxi ověřte jejich správnost a aktuálnost v oficiálních zdrojích.",
+  "content_markdown": "# Přehled české BOZP za 23.–29. listopadu 2026\n\nV ověřených oficiálních zdrojích nebyla zjištěna nová ani nově účinná obecná právní povinnost v oblasti pracovních úrazů, interních auditů, prověrek nebo řízení rizik. Podstatná je však nově zveřejněná judikatura k posuzování pracovního úrazu.\n\n## Pád po mdlobě může být pracovním úrazem\n\n**Stav:** výklad judikatury; nejde o nový právní předpis ani nezávazný návrh.\n\n**Zveřejněno:** 24. 11. 2026.\n\n**Datum účinnosti:** není relevantní; rozsudek vykládá stávající definici pracovního úrazu.\n\nBOZPinfo zveřejnilo rozbor rozsudku Nejvyššího soudu sp. zn. 21 Cdo 1913/2026. Jestliže zaměstnanec při plnění pracovních úkolů v důsledku mdloby nebo jiné náhlé zdravotní indispozice upadne a poraní se nárazem na podlahu či jiný předmět, může jít o pracovní úraz. Rozhodující je vnější úrazový děj, který způsobil zranění, nikoli samotná vnitřní příčina pádu. Samotný projev vnitřního onemocnění bez vnějšího úrazového děje pracovním úrazem automaticky není.\n\n**Oficiální zdroj:** https://www.bozpinfo.cz/tematicke-okruhy/prispevek/uraz-v-dusledku-momentalni-indispozice-odporuje-definici-pracovniho-urazu\n\n**Praktický význam:** Při šetření je nutné oddělit příčinu pádu od bezprostřední příčiny poškození zdraví. Událost nelze odmítnout jako pracovní úraz pouze proto, že pádu předcházela mdloba nebo jiná zdravotní indispozice.\n\n**Dopad na aplikaci:** Manažer BOZP – návrh k posouzení: v Knize úrazů a metodice šetření doplnit kontrolní otázku, co přímo způsobilo poškození zdraví, a samostatně evidovat příčinu pádu. U pádu po nevolnosti by aplikace neměla automaticky nabízet závěr, že nejde o pracovní úraz.\n\n## Ostatní sledované oblasti\n\nV dostupných výstupech e-Sbírky, MPSV, SÚIP a ČBÚ nebyla ve sledovaném týdnu zjištěna další podstatná změna právních požadavků, evidence úrazů, interních auditů nebo řízení rizik.\n\n**Dříve vydaná významná změna právě nabývající účinnosti:** pro tento týden nebyla zjištěna.",
+  "items": [
+    {
+      "id": "2026-W48-001",
+      "category": "ostatni",
+      "title": "Pád po mdlobě může být pracovním úrazem",
+      "text": "BOZPinfo zveřejnilo rozbor rozsudku Nejvyššího soudu sp. zn. 21 Cdo 1913/2026. Jestliže zaměstnanec při plnění pracovních úkolů v důsledku mdloby nebo jiné náhlé zdravotní indispozice upadne a poraní se nárazem na podlahu či jiný předmět, může jít o pracovní úraz. Rozhodující je vnější úrazový děj, který způsobil zranění, nikoli samotná vnitřní příčina pádu. Samotný projev vnitřního onemocnění bez vnějšího úrazového děje pracovním úrazem automaticky není.",
+      "source": {
+        "name": "BOZPinfo – Výzkumný institut práce a sociálních věcí",
+        "url": "https://www.bozpinfo.cz/tematicke-okruhy/prispevek/uraz-v-dusledku-momentalni-indispozice-odporuje-definici-pracovniho-urazu",
+        "published_at": "2026-11-24"
+      },
+      "effective_at": null,
+      "practical_meaning": "Při šetření je nutné oddělit příčinu pádu od bezprostřední příčiny poškození zdraví. Událost nelze odmítnout jako pracovní úraz pouze proto, že pádu předcházela mdloba nebo jiná zdravotní indispozice.",
+      "recommendation": "Manažer BOZP – návrh k posouzení: v Knize úrazů a metodice šetření doplnit kontrolní otázku, co přímo způsobilo poškození zdraví, a samostatně evidovat příčinu pádu. U pádu po nevolnosti by aplikace neměla automaticky nabízet závěr, že nejde o pracovní úraz."
+    }
+  ]
+}
