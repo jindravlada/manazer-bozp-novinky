@@ -2,9 +2,9 @@
   "format": "manazer-bozp-novinky-index",
   "format_version": 1,
   "feed": "manazer-bozp-novinky",
-  "sequence": 4,
-  "issued_at": "2026-11-30",
-  "expires_at": "2027-02-28",
+  "sequence": 5,
+  "issued_at": "2026-12-07",
+  "expires_at": "2027-03-07",
   "reviews": [
     {
       "id": "2026-W41",
@@ -69,6 +69,14 @@
       "period_end": "2026-11-29",
       "file": "prehledy/2026-W48.json",
       "sha256": "8b0e627204cd7a02effa4f8bd0d33007bf963682525445f0161229d1f94e967e"
+    },
+    {
+      "id": "2026-W49",
+      "issued_at": "2026-12-07",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "file": "prehledy/2026-W49.json",
+      "sha256": "30220d4f444850e1d5e859e622dc4befc606685072de41a764f38fae85dc5b7f"
     }
   ]
 }

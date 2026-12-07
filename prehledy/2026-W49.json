@@ -1,0 +1,43 @@
+{
+  "format": "manazer-bozp-novinky-prehled",
+  "format_version": 1,
+  "id": "2026-W49",
+  "issued_at": "2026-12-07",
+  "period": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "status": "novinky",
+  "ai_notice": "Tento přehled byl vytvořen pomocí umělé inteligence. Může obsahovat nepřesnosti nebo opomenutí. Před použitím informací v praxi ověřte jejich správnost a aktuálnost v oficiálních zdrojích.",
+  "content_markdown": "# BOZP za 30. 11.–6. 12. 2026 · 2026-W49\n\n## Vyhlášena novela stavebního a technického řádu drah\n\nDne 1. 12. 2026 byla vyhlášena vyhláška č. 237/2026 Sb., která mění vyhlášku č. 177/1995 Sb., stavební a technický řád drah. Existence novely a datum vyhlášení jsou ověřeny v e-Sbírce. Úplný text nebyl v oficiálním zdroji strojově čitelný; konkrétní změny a datum účinnosti proto v tomto přehledu nejsou potvrzeny.\n\nZveřejněno: 2026-12-01.\n\nZdroj: https://e-sbirka.gov.cz/sb/2026/237\n\nProvozovatelé drah mají prověřit novelu před aktualizací technických a kontrolních postupů. Jde o odvětvovou bezpečnost drážního provozu, nikoli automaticky o novou obecnou povinnost BOZP.\n\nManažer BOZP – návrh k posouzení: zařadit novelu k odbornému vyhodnocení právních požadavků; bez ověření úplného znění neměnit automaticky kontrolní lhůty ani metodiky.\n\n## Nové pilotní programy prevence BOZP od RILSA\n\nRILSA zveřejnila pět pilotních programů prevence BOZP s metodickými listy, formuláři a kontrolními seznamy, včetně podkladů pro řízení rizik. Jde o nezávazné metodické materiály, nikoli nový právní požadavek. Datum účinnosti není relevantní.\n\nZveřejněno: 2026-11-30.\n\nZdroj: https://www.bozpinfo.cz/tematicke-okruhy/prispevek/nove-edukativni-programy-prevence-bozp-nabidnou-podnikum-prakticke-navody-i-uzitecne-kontrolni-nastr\n\nMateriály mohou pomoci při revizi prevence a kontrolní činnosti zejména malých a středních podniků.\n\nManažer BOZP – návrh k posouzení: porovnat materiály s vlastní metodikou řízení rizik, auditů a prověrek. Zveřejnění samo nevyžaduje novou funkci ani převzetí předdefinovaných otázek.\n\nOmezení: přehled netvrdí úplnou absenci dalších novel ani právě účinných změn; vychází z ověřených dostupných zdrojů. Dříve vydanou významnou změnu právě nabývající účinnosti se nepodařilo spolehlivě doložit.",
+  "items": [
+    {
+      "id": "2026-W49-001",
+      "category": "pravni_predpis",
+      "title": "Vyhlášena novela stavebního a technického řádu drah",
+      "text": "Dne 1. 12. 2026 byla vyhlášena vyhláška č. 237/2026 Sb., která mění vyhlášku č. 177/1995 Sb., stavební a technický řád drah. Existence novely a datum vyhlášení jsou ověřeny v e-Sbírce. Úplný text nebyl v oficiálním zdroji strojově čitelný; konkrétní změny a datum účinnosti proto v tomto přehledu nejsou potvrzeny.",
+      "source": {
+        "name": "e-Sbírka",
+        "url": "https://e-sbirka.gov.cz/sb/2026/237",
+        "published_at": "2026-12-01"
+      },
+      "effective_at": null,
+      "practical_meaning": "Provozovatelé drah mají prověřit novelu před aktualizací technických a kontrolních postupů. Jde o odvětvovou bezpečnost drážního provozu, nikoli automaticky o novou obecnou povinnost BOZP.",
+      "recommendation": "Manažer BOZP – návrh k posouzení: zařadit novelu k odbornému vyhodnocení právních požadavků; bez ověření úplného znění neměnit automaticky kontrolní lhůty ani metodiky."
+    },
+    {
+      "id": "2026-W49-002",
+      "category": "metodicky_pokyn",
+      "title": "Nové pilotní programy prevence BOZP od RILSA",
+      "text": "RILSA zveřejnila pět pilotních programů prevence BOZP s metodickými listy, formuláři a kontrolními seznamy, včetně podkladů pro řízení rizik. Jde o nezávazné metodické materiály, nikoli nový právní požadavek. Datum účinnosti není relevantní.",
+      "source": {
+        "name": "BOZPinfo / RILSA",
+        "url": "https://www.bozpinfo.cz/tematicke-okruhy/prispevek/nove-edukativni-programy-prevence-bozp-nabidnou-podnikum-prakticke-navody-i-uzitecne-kontrolni-nastr",
+        "published_at": "2026-11-30"
+      },
+      "effective_at": null,
+      "practical_meaning": "Materiály mohou pomoci při revizi prevence a kontrolní činnosti zejména malých a středních podniků.",
+      "recommendation": "Manažer BOZP – návrh k posouzení: porovnat materiály s vlastní metodikou řízení rizik, auditů a prověrek. Zveřejnění samo nevyžaduje novou funkci ani převzetí předdefinovaných otázek."
+    }
+  ]
+}
