@@ -1,0 +1,29 @@
+{
+  "format": "manazer-bozp-novinky-prehled",
+  "format_version": 1,
+  "id": "2026-W50",
+  "issued_at": "2026-12-14",
+  "period": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "status": "novinky",
+  "ai_notice": "Tento přehled byl vytvořen pomocí umělé inteligence. Může obsahovat nepřesnosti nebo opomenutí. Před použitím informací v praxi ověřte jejich správnost a aktuálnost v oficiálních zdrojích.",
+  "content_markdown": "# BOZP za 7.–13. prosince 2026 · 2026-W50\n\nČÁSTEČNÝ PŘEHLED – legislativní kontrola není úplná. Nepodařilo se spolehlivě ověřit úplný soupis nově vyhlášených a právě účinných změn v e-Sbírce. Tento přehled proto nepotvrzuje, že nebyly nové povinnosti pro právní požadavky, šetření úrazů, audity, prověrky nebo řízení rizik. Nepotvrzené předpisy nejsou zahrnuty. Dříve vydanou významnou změnu právě nabývající účinnosti se nepodařilo doložit.\n\n## SÚIP: omezení osobního poradenství na konci roku\n\nSÚIP dne 7. 12. 2026 oznámil zkrácené úřední hodiny SÚIP a všech oblastních inspektorátů: 23. a 31. prosince do 12:00, 28.–30. prosince do 14:00. Omezení zahrnuje poskytování poradenství a zelenou linku. Jde o organizační sdělení, nikoli změnu právních požadavků BOZP; datum právní účinnosti není relevantní.\n\nZveřejněno: 7. 12. 2026.\nZdroj: https://suip.gov.cz/web/suip/vsechny-clanky/-/asset_publisher/BwIpyjT9IXe0/content/uprava-urednich-hodin-na-suip-a-oblastnich-inspektoratech-prace-v-obdobi-vanocnich-svatku\n\nPři plánování osobních konzultací s inspekcí práce je potřeba počítat s omezenou dostupností poradenství.\n\nManažer BOZP – návrh k posouzení: bez požadavku na změnu funkcí nebo metodik. Organizační informaci lze případně zaznamenat do Agendy.\n\nJedinou zařazenou ověřenou informací je organizační sdělení. Nejde o náhradu úplného legislativního monitoringu.",
+  "items": [
+    {
+      "id": "2026-W50-001",
+      "category": "ostatni",
+      "title": "SÚIP: omezení osobního poradenství na konci roku",
+      "text": "SÚIP dne 7. 12. 2026 oznámil zkrácené úřední hodiny SÚIP a všech oblastních inspektorátů: 23. a 31. prosince do 12:00, 28.–30. prosince do 14:00. Omezení zahrnuje poskytování poradenství a zelenou linku. Jde o organizační sdělení, nikoli změnu právních požadavků BOZP; datum právní účinnosti není relevantní.",
+      "source": {
+        "name": "Státní úřad inspekce práce",
+        "url": "https://suip.gov.cz/web/suip/vsechny-clanky/-/asset_publisher/BwIpyjT9IXe0/content/uprava-urednich-hodin-na-suip-a-oblastnich-inspektoratech-prace-v-obdobi-vanocnich-svatku",
+        "published_at": "2026-12-07"
+      },
+      "effective_at": null,
+      "practical_meaning": "Při plánování osobních konzultací s inspekcí práce je potřeba počítat s omezenou dostupností poradenství.",
+      "recommendation": "Manažer BOZP – návrh k posouzení: bez požadavku na změnu funkcí nebo metodik. Organizační informaci lze případně zaznamenat do Agendy."
+    }
+  ]
+}
