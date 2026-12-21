@@ -1,0 +1,29 @@
+{
+  "format": "manazer-bozp-novinky-prehled",
+  "format_version": 1,
+  "id": "2026-W51",
+  "issued_at": "2026-12-21",
+  "period": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "status": "novinky",
+  "ai_notice": "Tento přehled byl vytvořen pomocí umělé inteligence. Může obsahovat nepřesnosti nebo opomenutí. Před použitím informací v praxi ověřte jejich správnost a aktuálnost v oficiálních zdrojích.",
+  "content_markdown": "# Novinky BOZP · 2026-W51 (14.–20. prosince 2026)\n\n## Odškodnění smrtelných pracovních úrazů: podklad pro rok 2027\n\nSdělení MPSV č. 279/2026 Sb. ze dne 16. 12. 2026 bylo vyhlášeno 18. 12. 2026. Samostatnou účinnost neuvádí. Průměrná mzda pro výpočet činí 50 383 Kč.\n\nZdroj: https://e-sbirka.gov.cz/sb/2026/279\n\nU nároků vzniklých v roce 2027 činí zákonné minimum jednorázové náhrady 1 007 700 Kč na oprávněného pozůstalého a nejnižší zákonný limit náhrady výdajů na pomník či desku 75 600 Kč. Rozhoduje rok vzniku nároku, nikoli datum úrazu.\n\nManažer BOZP – návrh k posouzení: aktualizovat případnou pomůcku pro odškodnění. Evidence ani šetření úrazů se tímto sdělením nemění.\n\n## Připomenutí: úrazové renty od 1. 1. 2027\n\nNařízení vlády č. 258/2026 Sb. bylo vyhlášeno 10. 12. 2026, tedy před vykazovaným týdnem. Od 1. 1. 2027 se pro dříve vzniklé nároky zvyšuje rozhodný průměrný výdělek pro výpočet úrazové renty a náhrady na výživu pozůstalých o 0,2 % a 270 Kč. Nejde o zvýšení samotné renty o tuto částku. Zaměstnavatel by měl ověřit přepočet s pojišťovnou. Manažer BOZP – návrh k posouzení: připomenutí v Agendě nebo aktualizace případné metodiky odškodnění.\n\nZdroj: https://e-sbirka.gov.cz/sb/2026/258\n\nRozsah: přehled obsahuje ověřenou novinku k odškodnění. Nejde o potvrzení, že v ostatních oblastech BOZP žádné změny nenastaly.",
+  "items": [
+    {
+      "id": "2026-W51-001",
+      "category": "pravni_predpis",
+      "title": "Odškodnění smrtelných pracovních úrazů: podklad pro rok 2027",
+      "text": "Sdělení MPSV č. 279/2026 Sb. ze dne 16. 12. 2026 bylo vyhlášeno 18. 12. 2026. Samostatnou účinnost neuvádí. Průměrná mzda pro výpočet činí 50 383 Kč.",
+      "source": {
+        "name": "e-Sbírka",
+        "url": "https://e-sbirka.gov.cz/sb/2026/279",
+        "published_at": "2026-12-18"
+      },
+      "effective_at": null,
+      "practical_meaning": "U nároků vzniklých v roce 2027 činí zákonné minimum jednorázové náhrady 1 007 700 Kč na oprávněného pozůstalého a nejnižší zákonný limit náhrady výdajů na pomník či desku 75 600 Kč. Rozhoduje rok vzniku nároku, nikoli datum úrazu.",
+      "recommendation": "Manažer BOZP – návrh k posouzení: aktualizovat případnou pomůcku pro odškodnění. Evidence ani šetření úrazů se tímto sdělením nemění."
+    }
+  ]
+}
