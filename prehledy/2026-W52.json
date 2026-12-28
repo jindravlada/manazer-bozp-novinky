@@ -1,0 +1,29 @@
+{
+  "format": "manazer-bozp-novinky-prehled",
+  "format_version": 1,
+  "id": "2026-W52",
+  "issued_at": "2026-12-28",
+  "period": {
+    "start": "2026-12-21",
+    "end": "2026-12-27"
+  },
+  "status": "novinky",
+  "ai_notice": "Tento přehled byl vytvořen pomocí umělé inteligence. Může obsahovat nepřesnosti nebo opomenutí. Před použitím informací v praxi ověřte jejich správnost a aktuálnost v oficiálních zdrojích.",
+  "content_markdown": "# Novinky BOZP · 2026-W52\n21.–27. prosince 2026\n\n## Připomenutí: valorizace úrazových rent od 1. ledna 2027\n\nMPSV v přehledu aktualizovaném 22. 12. 2026 připomíná nařízení vlády č. 258/2026 Sb., vyhlášené 10. 12. 2026 a účinné od 1. 1. 2027. Rozhodný průměrný výdělek pro náhrady po skončení pracovní neschopnosti způsobené pracovním úrazem nebo nemocí z povolání a pro výživu pozůstalých se u nároků vzniklých před 1. 1. 2027 zvyšuje o 0,2 % a 270 Kč. Nejde o nové nařízení vydané ve vykazovaném týdnu ani o stejné zvýšení samotné vyplácené renty.\n\nZveřejnění/aktualizace zdroje: 22. 12. 2026. Účinnost nařízení: 1. 1. 2027. Jde o platnou změnu s budoucí účinností a její nové oficiální připomenutí.\n\nZaměstnavatel by měl s pojišťovnou ověřit přepočet dotčených náhrad od ledna 2027.\n\nManažer BOZP – návrh k posouzení: připomenutí v Agendě a aktualizace případné metodiky odškodnění; z tohoto předpisu nevyplývá změna evidence nebo šetření úrazů.\n\nZdroj: https://mpsv.gov.cz/prehledne-zmeny-z-gesce-mpsv-od-1-ledna-2027-vyssi-rodicovsky-prispevek-rust-duchodu-i-minimalni-mzdy\n\nOmezení ověření: Nepodařilo se spolehlivě načíst úplný aktuální soupis a některá znění v e-Sbírce ani aktuality SÚIP. Přehled je částečný; nepotvrzuje, že jiné změny právních požadavků, šetření úrazů, auditů, prověrek či řízení rizik nenastaly.",
+  "items": [
+    {
+      "id": "2026-W52-001",
+      "category": "ostatni",
+      "title": "Připomenutí: valorizace úrazových rent od 1. ledna 2027",
+      "text": "MPSV v přehledu aktualizovaném 22. 12. 2026 připomíná nařízení vlády č. 258/2026 Sb., vyhlášené 10. 12. 2026 a účinné od 1. 1. 2027. Rozhodný průměrný výdělek pro náhrady po skončení pracovní neschopnosti způsobené pracovním úrazem nebo nemocí z povolání a pro výživu pozůstalých se u nároků vzniklých před 1. 1. 2027 zvyšuje o 0,2 % a 270 Kč. Nejde o nové nařízení vydané ve vykazovaném týdnu ani o stejné zvýšení samotné vyplácené renty.",
+      "source": {
+        "name": "Ministerstvo práce a sociálních věcí",
+        "url": "https://mpsv.gov.cz/prehledne-zmeny-z-gesce-mpsv-od-1-ledna-2027-vyssi-rodicovsky-prispevek-rust-duchodu-i-minimalni-mzdy",
+        "published_at": "2026-12-22"
+      },
+      "effective_at": "2027-01-01",
+      "practical_meaning": "Zaměstnavatel by měl s pojišťovnou ověřit přepočet dotčených náhrad od ledna 2027.",
+      "recommendation": "Manažer BOZP – návrh k posouzení: připomenutí v Agendě a aktualizace případné metodiky odškodnění; z tohoto předpisu nevyplývá změna evidence nebo šetření úrazů."
+    }
+  ]
+}
